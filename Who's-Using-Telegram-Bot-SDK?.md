@@ -9,6 +9,7 @@ Format: `[@botname](https://telegram.me/botname) - Bot One Line Description`
 > If your organization uses as well, Feel free to add the name under this list :)
 
 - **Travel:** IALPA (Irish Air Lines Pilots' Association) - A Nonprofit Org.
+- [@runacorpbot](https://telegram.me/runacorpbot) - Corporate Bot to proxy Critical Notification to Channels like [this](https://t.me/kljds)
 
 ## Developer
 - [@VGMbot](https://telegram.me/VGMbot) - Group Management
