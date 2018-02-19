@@ -11,6 +11,9 @@ Format: `[@botname](https://telegram.me/botname) - Bot One Line Description`
 - **Travel:** IALPA (Irish Air Lines Pilots' Association) - A Nonprofit Org.
 - [@RunACorpbot](https://telegram.me/RunACorpbot) - Corporate Bot to proxy Critical Notification to Channels like [this](https://t.me/kljds)
 
+## Finance
+- [@BitnalEventsBot](https://telegram.me/BitnalEventsBot) - Cryptocurrencies events
+
 ## Developer
 - [@VGMbot](https://telegram.me/VGMbot) - Group Management
 
