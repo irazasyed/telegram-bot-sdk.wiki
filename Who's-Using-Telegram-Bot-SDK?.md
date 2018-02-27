@@ -13,6 +13,7 @@ Format: `[@botname](https://telegram.me/botname) - Bot One Line Description`
 
 ## Finance
 - [@BitnalEventsBot](https://telegram.me/BitnalEventsBot) - Cryptocurrencies events
+- [@AOFXEventBot](https://telegram.me/AOFXEventBot) - Forex Finance News
 
 ## Developer
 - [@VGMbot](https://telegram.me/VGMbot) - Group Management
