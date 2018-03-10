@@ -14,6 +14,7 @@ Format: `[@botname](https://telegram.me/botname) - Bot One Line Description`
 ## Finance
 - [@BitnalEventsBot](https://telegram.me/BitnalEventsBot) - Cryptocurrencies events
 - [@AOFXEventBot](https://telegram.me/AOFXEventBot) - Forex Finance News
+- [@AlfaCapitalOPIFBot](https://telegram.me/AlfaCapitalOPIFBot) - AlfaCapital Unit Investment Funds helper bot (RUS)
 
 ## Developer
 - [@VGMbot](https://telegram.me/VGMbot) - Group Management
