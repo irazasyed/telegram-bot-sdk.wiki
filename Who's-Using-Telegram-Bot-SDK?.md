@@ -75,6 +75,7 @@ Format: `[@botname](https://telegram.me/botname) - Bot One Line Description`
 - [@burna_bot](https://telegram.me/burna_bot) - No Description.
 - [@ruasjalanbot](https://telegram.me/ruasjalanbot) - sharing pictures/images/video about traffic jam.
 source code available at https://github.com/kukuhtw/ruasjalantelegrambot
+- [@zar_robot](https://telegram.me/zar_robot) - A Gold and jewelry portal - Uses for Submit Data. Website [here](https://zarkharid.com/)
 
 # Available Categories
 
