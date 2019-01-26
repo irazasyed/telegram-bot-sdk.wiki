@@ -1,1 +1,0 @@
-``https://github.com/irazasyed/telegram-bot-sdk.wiki.git
