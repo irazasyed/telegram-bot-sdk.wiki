@@ -57,6 +57,7 @@ Format:  `[@botname](https://telegram.me/botname) - Bot One Line Description`
 
 -   [@Shmsher_bot](https://telegram.me/Shmsher_bot)  - Social Work.
 -   [@MyInstagramRobot](https://telegram.me/MyInstagramRobot)  - Instagram Media, Profile picture and Story downloader
+-   [@InstagramUpdatesBot](https://telegram.me/InstagramUpdatesBot)  - Follow public Instagram profiles from Telegram.
 
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#utilities)Utilities
 
