@@ -61,6 +61,7 @@ Format:  `[@botname](https://telegram.me/botname) - Bot One Line Description`
 
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#utilities)Utilities
 
+-   [@visiontest1bot](https://telegram.me/visiontest1bot) - Vision bot Describes photographs and recognizes text in pictures for the Blind and visually impaired.  Support jpg gif png images.
 -   [@dictionary_robot](https://telegram.me/dictionary_robot)  - English to Persian and Persian to English Dictionary.
 -   [@Asuka_Bot](https://telegram.me/Asuka_Bot)  - Asuka is a utility bot intended to provide functions that you would usually have to leave Telegram and open another program for. Perfect examples are the IMDb and Google search commands.
 -   [@the_secu_bot](https://telegram.me/the_secu_bot)  - Create public self-destructing data packages using open-source service  [SЁCU](https://secu.su/).
