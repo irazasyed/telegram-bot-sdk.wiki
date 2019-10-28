@@ -23,6 +23,8 @@ Format:  `[@botname](https://telegram.me/botname) - Bot One Line Description`
 
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#education)Education
 
+-   [@SIGEUPBot](https://telegram.me/SIGEUPBot) - Academic Management System of Universidade Pedagógica (Mozambique)
+-   [@DireitoUEMLebreBot](https://telegram.me/DireitoUEMLebreBot) - Access the results of enrolled subjects (Mozambique)
 -   [@ArabicEnglishBot](https://telegram.me/ArabicEnglishBot)  - Arabic <> English Dictionary.
 -   [@UVaStalkerBot](https://telegram.me/UVaStalkerBot)  - Stalk submissions from UVa Online Judge users.
 
