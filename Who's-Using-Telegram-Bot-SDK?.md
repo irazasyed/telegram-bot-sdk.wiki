@@ -37,12 +37,12 @@ Format:  `[@botname](https://telegram.me/botname) - Bot One Line Description`
 -   [@ybobot](https://telegram.me/ybobot)  - A funny interactive Jukebox.
 
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#games)Games
-
 -   [@PokeNoteBot](https://telegram.me/PokeNoteBot)  - My Bot sends a message when a Pokemon disappears in Bocholt (Germany) for PokemonGO
 -   [@MyPokerBot](https://telegram.me/MyPokerBot)  - MyPokerBot lets you play Texas Hold 'em Poker with Telegram users at a 5 person table.
 -   [@AbnaBot](https://telegram.me/AbnaBot)  - Play games like Connect Four and Number Guess with friends and Telegram users. (Persian)
 -   [@ENLAgentBot](https://telegram.me/ENLAgentBot)  - Enlightened Agent Bot [Beta] - Bridging the communication gap between Ingress players
 -   [@minroobot](https://telegram.me/minroobot)  - Should you remember minesweeper from Windows, @minroobot offers a 2-player version of the game as well as the original single player one.
+-   [@RPGBankBot](https://telegram.me/RPGBankBot)  - A Telegram Bot that mimics a bank for role play games and more
 
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#health--fitness)Health & Fitness
 
