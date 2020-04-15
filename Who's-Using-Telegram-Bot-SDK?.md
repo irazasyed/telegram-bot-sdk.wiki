@@ -86,6 +86,10 @@ Format:  `[@botname](https://telegram.me/botname) - Bot One Line Description`
 
 -   [@TooGoosh_Bot](https://telegram.me/toogoosh_bot)  - The Most Compelete Collection of Persian Musics.
 
+## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#business)Business
+
+-   [@OkvedKodBot](https://telegram.me/OkvedKodBot) - All-Russian Classifier of Economic Activities (Общероссийский классификатор видов экономической деятельности) (RUS).
+
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#other)Other
 
 -   [@burna_bot](https://telegram.me/burna_bot)  - No Description.
