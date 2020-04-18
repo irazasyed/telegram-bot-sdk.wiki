@@ -49,6 +49,7 @@ Format:  `[@botname](https://telegram.me/botname) - Bot One Line Description`
 -   [@WeightLogBot](https://telegram.me/WeightLogBot)  - Logs your weight, and gives you a JSON API and nice output commands to see your progress.
 -   [@SibDietBot](https://telegram.me/sibdietbot)  - preparation of dietary and medical advice (Persian).
 -   [@leofoodbot](https://telegram.me/leofoodbot)  - Shows nutrition facts for more than 8500 foods, calculates recommended daily intake of calories and sends different snack-sized video recipes.
+-   [@covidarg_bot](https://telegram.me/covidarg_bot) - Real-time information on Coronavirus cases by country. (Spanish)
 
 ## [](https://github.com/irazasyed/telegram-bot-sdk/wiki/Who's-Using-Telegram-Bot-SDK%3F/076756fe961b53434fc0528bdfd5a1668148bc31#reference)Reference
 
