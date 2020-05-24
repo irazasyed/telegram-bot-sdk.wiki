@@ -1,1 +1,0 @@
-Welcome to Telegram Bot SDK Wiki!
